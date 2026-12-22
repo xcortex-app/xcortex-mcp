@@ -1,12 +1,17 @@
 # XCortex
 
-XCortex is an AI planner. From any MCP client, you can add, find, move, and complete tasks, plan your days, and track goals.
+[![Glama MCP Connector](https://img.shields.io/badge/Glama-MCP_Connector-blue)](https://glama.ai/mcp/connectors/com.xcortex/xcortex)
 
-This public repository documents the official MCP Registry entry [`com.xcortex/xcortex`](https://registry.modelcontextprotocol.io/v0/servers?search=com.xcortex/xcortex). The server itself is hosted remotely; this repo does not contain server code.
+XCortex is a remote MCP server for task management, personal productivity, daily agenda, project and goal tracking, and todo list workflows. From Claude, Cursor, VS Code, and [other MCP clients](https://xcortex.com/connect), you can add, find, move, and complete tasks, plan your days, and track goals. The hosted server needs zero local install.
 
-- **Remote URL:** `https://xcortex.com/mcp/connect` (Streamable HTTP)
+This public repository documents the official MCP Registry entry [`com.xcortex/xcortex`](https://registry.modelcontextprotocol.io/v0/servers?search=com.xcortex/xcortex). The server itself is hosted remotely; this repo does not contain server code. The verified Glama listing is [glama.ai/mcp/connectors/com.xcortex/xcortex](https://glama.ai/mcp/connectors/com.xcortex/xcortex).
+
+- **Remote MCP server:** `https://xcortex.com/mcp/connect` (Streamable HTTP, OAuth 2.1, zero local install)
+- **Clients:** Works with Claude, Cursor, VS Code, and [other MCP clients](https://xcortex.com/connect)
 - **Setup guide:** [xcortex.com/connect](https://xcortex.com/connect)
-- **Auth:** Sign in with your XCortex account when your client starts the OAuth flow. You need an XCortex account.
+- **Auth:** Sign in with your XCortex account when your client starts the OAuth 2.1 flow. You need an XCortex account.
+- **Tools:** 10 focused tools — `add`, `agenda`, `ask_xcortex`, `complete`, `edit`, `get`, `goals`, `list`, `move`, and `undo`. `undo` is assistant-scoped: it reverses the most recent change an assistant made in XCortex.
+- **Free plan:** 9 of 10 tools are unmetered. Only `ask_xcortex` counts against your AI allowance.
 
 ## What you can do
 
